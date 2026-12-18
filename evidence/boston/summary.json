@@ -1,0 +1,700 @@
+{
+  "held-out": {
+    "hardware": {
+      "runs": 240,
+      "eligible": 150,
+      "first_pool": 40,
+      "hits": 197,
+      "cases_solved": 43,
+      "presolve": 98,
+      "candidate": 65,
+      "recovery": 34,
+      "best": 0,
+      "median_miss": 4248
+    },
+    "ideal": {
+      "runs": 240,
+      "eligible": 150,
+      "first_pool": 40,
+      "hits": 197,
+      "cases_solved": 43,
+      "presolve": 97,
+      "candidate": 66,
+      "recovery": 34,
+      "best": 0,
+      "median_miss": 4483,
+      "first_hardware_minus_control_pp": 0.0,
+      "first_interval_pp": [
+        -1.9230769230769231,
+        1.923387096774189
+      ],
+      "final_hardware_minus_control_pp": 0.0,
+      "final_interval_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "anneal": {
+      "runs": 240,
+      "eligible": 150,
+      "first_pool": 36,
+      "hits": 197,
+      "cases_solved": 43,
+      "presolve": 97,
+      "candidate": 66,
+      "recovery": 34,
+      "best": 0,
+      "median_miss": 4248,
+      "first_hardware_minus_control_pp": 2.6666666666666665,
+      "first_interval_pp": [
+        0.0,
+        6.107259697772234
+      ],
+      "final_hardware_minus_control_pp": 0.0,
+      "final_interval_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "uniform": {
+      "runs": 240,
+      "eligible": 150,
+      "first_pool": 35,
+      "hits": 199,
+      "cases_solved": 44,
+      "presolve": 101,
+      "candidate": 45,
+      "recovery": 53,
+      "best": 0,
+      "median_miss": 4298,
+      "first_hardware_minus_control_pp": 3.3333333333333335,
+      "first_interval_pp": [
+        -2.097902097902098,
+        9.30232558139535
+      ],
+      "final_hardware_minus_control_pp": -0.8333333333333334,
+      "final_interval_pp": [
+        -2.0833333333333335,
+        0.0
+      ]
+    }
+  },
+  "usage": {
+    "jobs": 184,
+    "circuits": 769,
+    "shots": 787456,
+    "qpu_s": 691.0,
+    "cpu_s": 133.14399599999982
+  },
+  "development": {
+    "hardware": {
+      "runs": 240,
+      "eligible": 155,
+      "first_pool": 37,
+      "hits": 193,
+      "cases_solved": 42,
+      "presolve": 95,
+      "candidate": 56,
+      "recovery": 42,
+      "best": 0,
+      "median_miss": 3526
+    },
+    "ideal": {
+      "runs": 240,
+      "eligible": 155,
+      "first_pool": 35,
+      "hits": 192,
+      "cases_solved": 42,
+      "presolve": 95,
+      "candidate": 57,
+      "recovery": 40,
+      "best": 0,
+      "median_miss": 4188.5
+    },
+    "anneal": {
+      "runs": 240,
+      "eligible": 155,
+      "first_pool": 40,
+      "hits": 193,
+      "cases_solved": 42,
+      "presolve": 96,
+      "candidate": 59,
+      "recovery": 38,
+      "best": 0,
+      "median_miss": 3526
+    },
+    "uniform": {
+      "runs": 240,
+      "eligible": 155,
+      "first_pool": 27,
+      "hits": 191,
+      "cases_solved": 42,
+      "presolve": 97,
+      "candidate": 39,
+      "recovery": 55,
+      "best": 0,
+      "median_miss": 4087
+    }
+  },
+  "all": {
+    "hardware": {
+      "runs": 480,
+      "eligible": 305,
+      "first_pool": 77,
+      "hits": 390,
+      "cases_solved": 85,
+      "presolve": 193,
+      "candidate": 121,
+      "recovery": 76,
+      "best": 0,
+      "median_miss": 4088.0
+    },
+    "ideal": {
+      "runs": 480,
+      "eligible": 305,
+      "first_pool": 75,
+      "hits": 389,
+      "cases_solved": 85,
+      "presolve": 192,
+      "candidate": 123,
+      "recovery": 74,
+      "best": 0,
+      "median_miss": 4290
+    },
+    "anneal": {
+      "runs": 480,
+      "eligible": 305,
+      "first_pool": 76,
+      "hits": 390,
+      "cases_solved": 85,
+      "presolve": 193,
+      "candidate": 125,
+      "recovery": 72,
+      "best": 0,
+      "median_miss": 4109.0
+    },
+    "uniform": {
+      "runs": 480,
+      "eligible": 305,
+      "first_pool": 62,
+      "hits": 390,
+      "cases_solved": 86,
+      "presolve": 198,
+      "candidate": 84,
+      "recovery": 108,
+      "best": 0,
+      "median_miss": 4219.5
+    }
+  },
+  "new": {
+    "hardware": {
+      "runs": 420,
+      "eligible": 249,
+      "first_pool": 51,
+      "hits": 344,
+      "cases_solved": 75,
+      "presolve": 187,
+      "candidate": 89,
+      "recovery": 68,
+      "best": 0,
+      "median_miss": 3864.0
+    },
+    "ideal": {
+      "runs": 420,
+      "eligible": 249,
+      "first_pool": 49,
+      "hits": 343,
+      "cases_solved": 75,
+      "presolve": 186,
+      "candidate": 90,
+      "recovery": 67,
+      "best": 0,
+      "median_miss": 4133
+    },
+    "anneal": {
+      "runs": 420,
+      "eligible": 249,
+      "first_pool": 51,
+      "hits": 344,
+      "cases_solved": 75,
+      "presolve": 187,
+      "candidate": 92,
+      "recovery": 65,
+      "best": 0,
+      "median_miss": 3907.0
+    },
+    "uniform": {
+      "runs": 420,
+      "eligible": 249,
+      "first_pool": 40,
+      "hits": 344,
+      "cases_solved": 76,
+      "presolve": 192,
+      "candidate": 56,
+      "recovery": 96,
+      "best": 0,
+      "median_miss": 4141.0
+    }
+  },
+  "new_rounds": [
+    {
+      "round": 1,
+      "jobs": 56,
+      "circuits": 249,
+      "shots": 254976,
+      "qpu_s": 215.0,
+      "new_exact": 222
+    },
+    {
+      "round": 2,
+      "jobs": 42,
+      "circuits": 183,
+      "shots": 187392,
+      "qpu_s": 160.0,
+      "new_exact": 75
+    },
+    {
+      "round": 3,
+      "jobs": 32,
+      "circuits": 122,
+      "shots": 124928,
+      "qpu_s": 117.0,
+      "new_exact": 30
+    },
+    {
+      "round": 4,
+      "jobs": 24,
+      "circuits": 93,
+      "shots": 95232,
+      "qpu_s": 87.0,
+      "new_exact": 17
+    }
+  ],
+  "new_batch": {
+    "state": "closed",
+    "backend": "ibm_boston",
+    "jobs_done": 154,
+    "qpu_s": 579,
+    "ru": 9.650193
+  },
+  "by_size": {
+    "20": {
+      "hardware": {
+        "runs": 60,
+        "eligible": 0,
+        "first_pool": 0,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 60,
+        "candidate": 0,
+        "recovery": 0,
+        "best": 0,
+        "median_miss": null
+      },
+      "ideal": {
+        "runs": 60,
+        "eligible": 0,
+        "first_pool": 0,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 60,
+        "candidate": 0,
+        "recovery": 0,
+        "best": 0,
+        "median_miss": null
+      },
+      "anneal": {
+        "runs": 60,
+        "eligible": 0,
+        "first_pool": 0,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 60,
+        "candidate": 0,
+        "recovery": 0,
+        "best": 0,
+        "median_miss": null
+      },
+      "uniform": {
+        "runs": 60,
+        "eligible": 0,
+        "first_pool": 0,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 60,
+        "candidate": 0,
+        "recovery": 0,
+        "best": 0,
+        "median_miss": null
+      }
+    },
+    "30": {
+      "hardware": {
+        "runs": 60,
+        "eligible": 1,
+        "first_pool": 0,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 60,
+        "candidate": 0,
+        "recovery": 0,
+        "best": 0,
+        "median_miss": null
+      },
+      "ideal": {
+        "runs": 60,
+        "eligible": 1,
+        "first_pool": 0,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 60,
+        "candidate": 0,
+        "recovery": 0,
+        "best": 0,
+        "median_miss": null
+      },
+      "anneal": {
+        "runs": 60,
+        "eligible": 1,
+        "first_pool": 0,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 60,
+        "candidate": 0,
+        "recovery": 0,
+        "best": 0,
+        "median_miss": null
+      },
+      "uniform": {
+        "runs": 60,
+        "eligible": 1,
+        "first_pool": 0,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 60,
+        "candidate": 0,
+        "recovery": 0,
+        "best": 0,
+        "median_miss": null
+      }
+    },
+    "40": {
+      "hardware": {
+        "runs": 60,
+        "eligible": 12,
+        "first_pool": 3,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 56,
+        "candidate": 3,
+        "recovery": 1,
+        "best": 0,
+        "median_miss": null
+      },
+      "ideal": {
+        "runs": 60,
+        "eligible": 12,
+        "first_pool": 3,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 56,
+        "candidate": 3,
+        "recovery": 1,
+        "best": 0,
+        "median_miss": null
+      },
+      "anneal": {
+        "runs": 60,
+        "eligible": 12,
+        "first_pool": 3,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 56,
+        "candidate": 3,
+        "recovery": 1,
+        "best": 0,
+        "median_miss": null
+      },
+      "uniform": {
+        "runs": 60,
+        "eligible": 12,
+        "first_pool": 1,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 58,
+        "candidate": 1,
+        "recovery": 1,
+        "best": 0,
+        "median_miss": null
+      }
+    },
+    "50": {
+      "hardware": {
+        "runs": 60,
+        "eligible": 52,
+        "first_pool": 25,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 15,
+        "candidate": 31,
+        "recovery": 14,
+        "best": 0,
+        "median_miss": null
+      },
+      "ideal": {
+        "runs": 60,
+        "eligible": 52,
+        "first_pool": 24,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 15,
+        "candidate": 31,
+        "recovery": 14,
+        "best": 0,
+        "median_miss": null
+      },
+      "anneal": {
+        "runs": 60,
+        "eligible": 52,
+        "first_pool": 24,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 16,
+        "candidate": 30,
+        "recovery": 14,
+        "best": 0,
+        "median_miss": null
+      },
+      "uniform": {
+        "runs": 60,
+        "eligible": 52,
+        "first_pool": 11,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 18,
+        "candidate": 14,
+        "recovery": 28,
+        "best": 0,
+        "median_miss": null
+      }
+    },
+    "60": {
+      "hardware": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 23,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 2,
+        "candidate": 34,
+        "recovery": 24,
+        "best": 0,
+        "median_miss": null
+      },
+      "ideal": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 23,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 1,
+        "candidate": 35,
+        "recovery": 24,
+        "best": 0,
+        "median_miss": null
+      },
+      "anneal": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 22,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 1,
+        "candidate": 36,
+        "recovery": 23,
+        "best": 0,
+        "median_miss": null
+      },
+      "uniform": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 21,
+        "hits": 60,
+        "cases_solved": 12,
+        "presolve": 2,
+        "candidate": 25,
+        "recovery": 33,
+        "best": 0,
+        "median_miss": null
+      }
+    },
+    "70": {
+      "hardware": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 20,
+        "hits": 56,
+        "cases_solved": 12,
+        "presolve": 0,
+        "candidate": 36,
+        "recovery": 20,
+        "best": 0,
+        "median_miss": 5759.0
+      },
+      "ideal": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 19,
+        "hits": 56,
+        "cases_solved": 12,
+        "presolve": 0,
+        "candidate": 36,
+        "recovery": 20,
+        "best": 0,
+        "median_miss": 5684.5
+      },
+      "anneal": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 19,
+        "hits": 56,
+        "cases_solved": 12,
+        "presolve": 0,
+        "candidate": 36,
+        "recovery": 20,
+        "best": 0,
+        "median_miss": 5759.0
+      },
+      "uniform": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 20,
+        "hits": 55,
+        "cases_solved": 12,
+        "presolve": 0,
+        "candidate": 26,
+        "recovery": 29,
+        "best": 0,
+        "median_miss": 5544
+      }
+    },
+    "80": {
+      "hardware": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 6,
+        "hits": 29,
+        "cases_solved": 10,
+        "presolve": 0,
+        "candidate": 16,
+        "recovery": 13,
+        "best": 0,
+        "median_miss": 6800
+      },
+      "ideal": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 6,
+        "hits": 28,
+        "cases_solved": 10,
+        "presolve": 0,
+        "candidate": 16,
+        "recovery": 12,
+        "best": 0,
+        "median_miss": 8330.0
+      },
+      "anneal": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 8,
+        "hits": 29,
+        "cases_solved": 10,
+        "presolve": 0,
+        "candidate": 19,
+        "recovery": 10,
+        "best": 0,
+        "median_miss": 7897
+      },
+      "uniform": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 9,
+        "hits": 29,
+        "cases_solved": 10,
+        "presolve": 0,
+        "candidate": 16,
+        "recovery": 13,
+        "best": 0,
+        "median_miss": 6321
+      }
+    },
+    "90": {
+      "hardware": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 0,
+        "hits": 5,
+        "cases_solved": 3,
+        "presolve": 0,
+        "candidate": 1,
+        "recovery": 4,
+        "best": 0,
+        "median_miss": 3901
+      },
+      "ideal": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 0,
+        "hits": 5,
+        "cases_solved": 3,
+        "presolve": 0,
+        "candidate": 2,
+        "recovery": 3,
+        "best": 0,
+        "median_miss": 4133
+      },
+      "anneal": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 0,
+        "hits": 5,
+        "cases_solved": 3,
+        "presolve": 0,
+        "candidate": 1,
+        "recovery": 4,
+        "best": 0,
+        "median_miss": 3987
+      },
+      "uniform": {
+        "runs": 60,
+        "eligible": 60,
+        "first_pool": 0,
+        "hits": 6,
+        "cases_solved": 4,
+        "presolve": 0,
+        "candidate": 2,
+        "recovery": 4,
+        "best": 0,
+        "median_miss": 4055.0
+      }
+    }
+  },
+  "paired_final": {
+    "ideal": {
+      "hardware_only": 1,
+      "control_only": 0
+    },
+    "anneal": {
+      "hardware_only": 0,
+      "control_only": 0
+    },
+    "uniform": {
+      "hardware_only": 2,
+      "control_only": 2
+    }
+  },
+  "rust_exit_counts": {
+    "0": 390,
+    "21": 90
+  }
+}

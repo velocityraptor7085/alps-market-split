@@ -1,0 +1,554 @@
+{
+  "all": {
+    "anneal": {
+      "trials": 960,
+      "hits": 774,
+      "solved": 87,
+      "stages": {
+        "presolve": 376,
+        "candidate": 244,
+        "recovery": 154,
+        "miss": 186
+      },
+      "wall_total": 269.8169802519842,
+      "wall_mean": 0.2810593544291502,
+      "wall_median": 0.03140018750127638,
+      "process_mean": 0.2807186760416678,
+      "cost_per_hit": 0.34860074967956617,
+      "mean_nodes": 3023333.721875
+    },
+    "unrestricted": {
+      "trials": 960,
+      "hits": 773,
+      "solved": 85,
+      "stages": {
+        "presolve": 351,
+        "search": 422,
+        "miss": 187
+      },
+      "wall_total": 236.54934282580507,
+      "wall_mean": 0.24640556544354694,
+      "wall_median": 0.01745025000127498,
+      "process_mean": 0.24611733958333304,
+      "cost_per_hit": 0.3060146737720635,
+      "mean_nodes": 2846184.2708333335
+    },
+    "ids": 96,
+    "anneal_only": 25,
+    "control_only": 24,
+    "joint": 749,
+    "anneal_only_ids": 4,
+    "control_only_ids": 2,
+    "anneal_faster_mean_ids": 18,
+    "joint_time_ratio_anneal_over_control": 1.3907675992442814,
+    "delta_pp": 0.10416666666666653,
+    "interval95_pp": [
+      -2.1875,
+      2.7083333333333335
+    ]
+  },
+  "held-out": {
+    "anneal": {
+      "trials": 480,
+      "hits": 389,
+      "solved": 44,
+      "stages": {
+        "presolve": 187,
+        "candidate": 125,
+        "recovery": 77,
+        "miss": 91
+      },
+      "wall_total": 135.09986824801308,
+      "wall_mean": 0.2814580588500272,
+      "wall_median": 0.03506445849779993,
+      "process_mean": 0.28113495000000105,
+      "cost_per_hit": 0.3473004325141724,
+      "mean_nodes": 3014465.09375
+    },
+    "unrestricted": {
+      "trials": 480,
+      "hits": 388,
+      "solved": 43,
+      "stages": {
+        "presolve": 177,
+        "search": 211,
+        "miss": 92
+      },
+      "wall_total": 120.7539724051021,
+      "wall_mean": 0.2515707758439627,
+      "wall_median": 0.01711508350126678,
+      "process_mean": 0.2513138854166665,
+      "cost_per_hit": 0.3112215783636652,
+      "mean_nodes": 2889773.308333333
+    },
+    "ids": 48,
+    "anneal_only": 13,
+    "control_only": 12,
+    "joint": 376,
+    "anneal_only_ids": 2,
+    "control_only_ids": 1,
+    "anneal_faster_mean_ids": 10,
+    "joint_time_ratio_anneal_over_control": 1.3473306798658244,
+    "delta_pp": 0.20833333333333323,
+    "interval95_pp": [
+      -2.291666666666667,
+      3.3333333333333335
+    ]
+  },
+  "development": {
+    "anneal": {
+      "trials": 480,
+      "hits": 385,
+      "solved": 43,
+      "stages": {
+        "presolve": 189,
+        "candidate": 119,
+        "recovery": 77,
+        "miss": 95
+      },
+      "wall_total": 134.71711200397112,
+      "wall_mean": 0.28066065000827317,
+      "wall_median": 0.029814479501510505,
+      "process_mean": 0.2803024020833345,
+      "cost_per_hit": 0.34991457663369124,
+      "mean_nodes": 3032202.35
+    },
+    "unrestricted": {
+      "trials": 480,
+      "hits": 385,
+      "solved": 42,
+      "stages": {
+        "presolve": 174,
+        "search": 211,
+        "miss": 95
+      },
+      "wall_total": 115.79537042070297,
+      "wall_mean": 0.24124035504313118,
+      "wall_median": 0.01755768750444986,
+      "process_mean": 0.24092079374999958,
+      "cost_per_hit": 0.3007671958979298,
+      "mean_nodes": 2802595.2333333334
+    },
+    "ids": 48,
+    "anneal_only": 12,
+    "control_only": 12,
+    "joint": 373,
+    "anneal_only_ids": 2,
+    "control_only_ids": 1,
+    "anneal_faster_mean_ids": 8,
+    "joint_time_ratio_anneal_over_control": 1.4425526307518275,
+    "delta_pp": -1.734723475976807e-16,
+    "interval95_pp": [
+      -3.5416666666666674,
+      4.374999999999999
+    ]
+  },
+  "20": {
+    "anneal": {
+      "trials": 120,
+      "hits": 120,
+      "solved": 12,
+      "stages": {
+        "presolve": 120
+      },
+      "wall_total": 0.11519987398060039,
+      "wall_mean": 0.0009599989498383366,
+      "wall_median": 0.0009465205002925359,
+      "process_mean": 0.0009575999999995292,
+      "cost_per_hit": 0.0009599989498383366,
+      "mean_nodes": 0
+    },
+    "unrestricted": {
+      "trials": 120,
+      "hits": 120,
+      "solved": 12,
+      "stages": {
+        "presolve": 120
+      },
+      "wall_total": 0.11454624689940829,
+      "wall_mean": 0.000954552057495069,
+      "wall_median": 0.0009231045041815378,
+      "process_mean": 0.0009518999999998723,
+      "cost_per_hit": 0.000954552057495069,
+      "mean_nodes": 0
+    },
+    "ids": 12,
+    "anneal_only": 0,
+    "control_only": 0,
+    "joint": 120,
+    "anneal_only_ids": 0,
+    "control_only_ids": 0,
+    "anneal_faster_mean_ids": 4,
+    "joint_time_ratio_anneal_over_control": 1.005706228697009,
+    "delta_pp": 0.0,
+    "interval95_pp": [
+      0.0,
+      0.0
+    ]
+  },
+  "30": {
+    "anneal": {
+      "trials": 120,
+      "hits": 120,
+      "solved": 12,
+      "stages": {
+        "presolve": 118,
+        "candidate": 2
+      },
+      "wall_total": 0.38163749790692236,
+      "wall_mean": 0.0031803124825576863,
+      "wall_median": 0.003092625003773719,
+      "process_mean": 0.0031755666666655785,
+      "cost_per_hit": 0.0031803124825576863,
+      "mean_nodes": 11.516666666666667
+    },
+    "unrestricted": {
+      "trials": 120,
+      "hits": 120,
+      "solved": 12,
+      "stages": {
+        "presolve": 118,
+        "search": 2
+      },
+      "wall_total": 0.3741552850988228,
+      "wall_mean": 0.0031179607091568564,
+      "wall_median": 0.0030863540087011643,
+      "process_mean": 0.00311137499999814,
+      "cost_per_hit": 0.0031179607091568564,
+      "mean_nodes": 8.308333333333334
+    },
+    "ids": 12,
+    "anneal_only": 0,
+    "control_only": 0,
+    "joint": 120,
+    "anneal_only_ids": 0,
+    "control_only_ids": 0,
+    "anneal_faster_mean_ids": 4,
+    "joint_time_ratio_anneal_over_control": 1.019997613574063,
+    "delta_pp": 0.0,
+    "interval95_pp": [
+      0.0,
+      0.0
+    ]
+  },
+  "40": {
+    "anneal": {
+      "trials": 120,
+      "hits": 120,
+      "solved": 12,
+      "stages": {
+        "candidate": 14,
+        "presolve": 106
+      },
+      "wall_total": 1.0479947501298739,
+      "wall_mean": 0.008733289584415615,
+      "wall_median": 0.006781957999919541,
+      "process_mean": 0.008719383333337594,
+      "cost_per_hit": 0.008733289584415615,
+      "mean_nodes": 787.5666666666667
+    },
+    "unrestricted": {
+      "trials": 120,
+      "hits": 120,
+      "solved": 12,
+      "stages": {
+        "search": 23,
+        "presolve": 97
+      },
+      "wall_total": 0.8202723729482386,
+      "wall_mean": 0.0068356031079019886,
+      "wall_median": 0.006789207996916957,
+      "process_mean": 0.006824308333334384,
+      "cost_per_hit": 0.0068356031079019886,
+      "mean_nodes": 175.15833333333333
+    },
+    "ids": 12,
+    "anneal_only": 0,
+    "control_only": 0,
+    "joint": 120,
+    "anneal_only_ids": 0,
+    "control_only_ids": 0,
+    "anneal_faster_mean_ids": 0,
+    "joint_time_ratio_anneal_over_control": 1.2776180018877767,
+    "delta_pp": 0.0,
+    "interval95_pp": [
+      0.0,
+      0.0
+    ]
+  },
+  "50": {
+    "anneal": {
+      "trials": 120,
+      "hits": 120,
+      "solved": 12,
+      "stages": {
+        "candidate": 64,
+        "presolve": 29,
+        "recovery": 27
+      },
+      "wall_total": 3.942110293879523,
+      "wall_mean": 0.032850919115662694,
+      "wall_median": 0.019884667002770584,
+      "process_mean": 0.032805108333334054,
+      "cost_per_hit": 0.032850919115662694,
+      "mean_nodes": 170894.15833333333
+    },
+    "unrestricted": {
+      "trials": 120,
+      "hits": 120,
+      "solved": 12,
+      "stages": {
+        "search": 105,
+        "presolve": 15
+      },
+      "wall_total": 1.549753916930058,
+      "wall_mean": 0.01291461597441715,
+      "wall_median": 0.01241231249878183,
+      "process_mean": 0.012901124999998792,
+      "cost_per_hit": 0.01291461597441715,
+      "mean_nodes": 26361.016666666666
+    },
+    "ids": 12,
+    "anneal_only": 0,
+    "control_only": 0,
+    "joint": 120,
+    "anneal_only_ids": 0,
+    "control_only_ids": 0,
+    "anneal_faster_mean_ids": 0,
+    "joint_time_ratio_anneal_over_control": 2.543700810054113,
+    "delta_pp": 0.0,
+    "interval95_pp": [
+      0.0,
+      0.0
+    ]
+  },
+  "60": {
+    "anneal": {
+      "trials": 120,
+      "hits": 120,
+      "solved": 12,
+      "stages": {
+        "candidate": 72,
+        "recovery": 45,
+        "presolve": 3
+      },
+      "wall_total": 11.937412925020908,
+      "wall_mean": 0.0994784410418409,
+      "wall_median": 0.09459772900299868,
+      "process_mean": 0.09934040000000074,
+      "cost_per_hit": 0.0994784410418409,
+      "mean_nodes": 1100209.3833333333
+    },
+    "unrestricted": {
+      "trials": 120,
+      "hits": 120,
+      "solved": 12,
+      "stages": {
+        "search": 119,
+        "presolve": 1
+      },
+      "wall_total": 4.057690330999321,
+      "wall_mean": 0.03381408609166101,
+      "wall_median": 0.022197916005097795,
+      "process_mean": 0.033760566666668275,
+      "cost_per_hit": 0.03381408609166101,
+      "mean_nodes": 236329.7
+    },
+    "ids": 12,
+    "anneal_only": 0,
+    "control_only": 0,
+    "joint": 120,
+    "anneal_only_ids": 0,
+    "control_only_ids": 0,
+    "anneal_faster_mean_ids": 0,
+    "joint_time_ratio_anneal_over_control": 2.9419231018748,
+    "delta_pp": 0.0,
+    "interval95_pp": [
+      0.0,
+      0.0
+    ]
+  },
+  "70": {
+    "anneal": {
+      "trials": 120,
+      "hits": 105,
+      "solved": 12,
+      "stages": {
+        "candidate": 62,
+        "miss": 15,
+        "recovery": 43
+      },
+      "wall_total": 44.03037549793953,
+      "wall_mean": 0.36691979581616274,
+      "wall_median": 0.2902748749984312,
+      "process_mean": 0.36646522500000295,
+      "cost_per_hit": 0.419336909504186,
+      "mean_nodes": 4212499.05
+    },
+    "unrestricted": {
+      "trials": 120,
+      "hits": 114,
+      "solved": 12,
+      "stages": {
+        "search": 114,
+        "miss": 6
+      },
+      "wall_total": 23.298168668014114,
+      "wall_mean": 0.19415140556678429,
+      "wall_median": 0.09211231249355478,
+      "process_mean": 0.19394109999999706,
+      "cost_per_hit": 0.20436990059661503,
+      "mean_nodes": 2134901.5416666665
+    },
+    "ids": 12,
+    "anneal_only": 1,
+    "control_only": 10,
+    "joint": 104,
+    "anneal_only_ids": 0,
+    "control_only_ids": 0,
+    "anneal_faster_mean_ids": 1,
+    "joint_time_ratio_anneal_over_control": 1.9083993875545198,
+    "delta_pp": -7.500000000000001,
+    "interval95_pp": [
+      -15.000000000000002,
+      -1.6666666666666667
+    ]
+  },
+  "80": {
+    "anneal": {
+      "trials": 120,
+      "hits": 49,
+      "solved": 10,
+      "stages": {
+        "recovery": 19,
+        "candidate": 30,
+        "miss": 71
+      },
+      "wall_total": 82.38901695799723,
+      "wall_mean": 0.6865751413166435,
+      "wall_median": 0.9677107080060523,
+      "process_mean": 0.6857808916666677,
+      "cost_per_hit": 1.6814085093468822,
+      "mean_nodes": 7794951.341666667
+    },
+    "unrestricted": {
+      "trials": 120,
+      "hits": 58,
+      "solved": 12,
+      "stages": {
+        "search": 58,
+        "miss": 62
+      },
+      "wall_total": 83.49176178901689,
+      "wall_mean": 0.6957646815751407,
+      "wall_median": 0.8881948955022381,
+      "process_mean": 0.6950499166666693,
+      "cost_per_hit": 1.4395131342933947,
+      "mean_nodes": 8448667.133333333
+    },
+    "ids": 12,
+    "anneal_only": 5,
+    "control_only": 14,
+    "joint": 44,
+    "anneal_only_ids": 0,
+    "control_only_ids": 2,
+    "anneal_faster_mean_ids": 5,
+    "joint_time_ratio_anneal_over_control": 0.5181225493606748,
+    "delta_pp": -7.500000000000001,
+    "interval95_pp": [
+      -13.333333333333334,
+      -1.666666666666667
+    ]
+  },
+  "90": {
+    "anneal": {
+      "trials": 120,
+      "hits": 20,
+      "solved": 5,
+      "stages": {
+        "miss": 100,
+        "recovery": 20
+      },
+      "wall_total": 125.97323245512962,
+      "wall_mean": 1.0497769371260801,
+      "wall_median": 1.106610750000982,
+      "process_mean": 1.0485052333333342,
+      "cost_per_hit": 6.298661622756481,
+      "mean_nodes": 10907316.758333333
+    },
+    "unrestricted": {
+      "trials": 120,
+      "hits": 1,
+      "solved": 1,
+      "stages": {
+        "miss": 119,
+        "search": 1
+      },
+      "wall_total": 122.84299421589822,
+      "wall_mean": 1.0236916184658185,
+      "wall_median": 1.020336312991276,
+      "process_mean": 1.0223984249999987,
+      "cost_per_hit": 122.84299421589822,
+      "mean_nodes": 11923031.308333334
+    },
+    "ids": 12,
+    "anneal_only": 19,
+    "control_only": 0,
+    "joint": 1,
+    "anneal_only_ids": 4,
+    "control_only_ids": 0,
+    "anneal_faster_mean_ids": 4,
+    "joint_time_ratio_anneal_over_control": 1.315432678088559,
+    "delta_pp": 15.833333333333332,
+    "interval95_pp": [
+      4.166666666666666,
+      30.0
+    ]
+  },
+  "80-90": {
+    "anneal": {
+      "trials": 240,
+      "hits": 69,
+      "solved": 15,
+      "stages": {
+        "recovery": 39,
+        "candidate": 30,
+        "miss": 171
+      },
+      "wall_total": 208.36224941312685,
+      "wall_mean": 0.8681760392213619,
+      "wall_median": 1.0173639999993611,
+      "process_mean": 0.867143062500001,
+      "cost_per_hit": 3.0197427451177803,
+      "mean_nodes": 9351134.05
+    },
+    "unrestricted": {
+      "trials": 240,
+      "hits": 59,
+      "solved": 13,
+      "stages": {
+        "search": 59,
+        "miss": 181
+      },
+      "wall_total": 206.3347560049151,
+      "wall_mean": 0.8597281500204796,
+      "wall_median": 0.9469140415021684,
+      "process_mean": 0.8587241708333339,
+      "cost_per_hit": 3.497199254320595,
+      "mean_nodes": 10185849.220833333
+    },
+    "ids": 24,
+    "anneal_only": 24,
+    "control_only": 14,
+    "joint": 45,
+    "anneal_only_ids": 4,
+    "control_only_ids": 2,
+    "anneal_faster_mean_ids": 9,
+    "joint_time_ratio_anneal_over_control": 0.5353974882417643,
+    "delta_pp": 4.166666666666666,
+    "interval95_pp": [
+      -3.7500000000000004,
+      13.333333333333334
+    ]
+  }
+}

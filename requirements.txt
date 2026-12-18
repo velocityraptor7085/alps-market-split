@@ -1,0 +1,5 @@
+numpy==2.5.5
+scipy==1.18.1
+cysignals==1.13.1
+fpylll==0.6.4
+qiskit==2.6.3

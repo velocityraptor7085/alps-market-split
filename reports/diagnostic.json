@@ -1,0 +1,18 @@
+{
+  "instance": "ms_10_050_002",
+  "seed": 3001,
+  "round": 2,
+  "kernel_dimension": 80,
+  "distinct_tails": 9216,
+  "support": 4,
+  "match_probability_ideal": 0.0015066346199844368,
+  "uniform_mean_energy": 7.285317774181671,
+  "warm_mean_energy": 5.824652441194086,
+  "ideal_mean_energy": 3.040760591761359,
+  "retained_abs_weight": 0.6069857144478537,
+  "nonzero_edges": 91,
+  "conversion_max_abs": 1.0658141036401503e-14,
+  "hit_energy": 2.7550702969862,
+  "nodes": 46688,
+  "score": 0
+}

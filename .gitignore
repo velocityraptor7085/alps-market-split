@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+.DS_Store
+.env
+.env.*
+hardware-private/
+rerun*/
